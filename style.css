@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --uscgreen: #007639;
+  --uscyellow: #fcc327;
+  --uscgold: #ffcc00;
+  --black: #000000;
+  --white: #ffffff;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: var(--white);
+  color: var(--black);
+}
+
+header {
+  background-color: #007639;
+  color: #fcc327;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: "Archivo Black", sans-serif;
+  letter-spacing: 1px;
+  font-size: 2em;
+  margin: 0 0 8px;
+}
+
+header p {
+  font-size: 1rem;
+  font-family: "Archivo Black";
+}
+
+nav {
+  background-color: var(--white);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+nav a {
+  color: var(--black);
+  text-decoration: solid;
+  text-shadow: black 10px, white 10px, red 10px;
+  padding: 10px 20px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s, transform 0.2s;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+nav a:hover {
+  background-color: var(--uscgreen);
+  color: var(--uscyellow);
+  border-radius: 5px;
+  transform: scale(1.05);
+}
+#intro {
+  text-align: center;
+}
+#intro h2 {
+  font-size: 2rem;
+  color: var(--uscgreen);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+#intro p {
+  font-size: 1.1rem;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section {
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 900px;
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid var(--uscgreen);
+  text-shadow: 1px 1px 4px rgba(255, 204, 0, 0.7);
+}
+
+h2 {
+  font-family: "Archivo Black", sans-serif;
+  color: var(--uscgreen);
+  border-bottom: 2px solid var(--uscyellow);
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+dl {
+  margin-left: 20px;
+}
+
+dt {
+  font-weight: bold;
+  color: var(--uscgreen);
+}
+
+dd {
+  margin-bottom: 10px;
+  margin-left: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--uscgreen);
+  color: var(--white);
+  font-family: "Archivo Black", sans-serif;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button {
+  width: 120px;
+  padding: 8px;
+  border: none;
+  background-color: var(--uscgreen);
+  color: var(--white);
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  align-self: flex-start;
+  font-family: "Archivo Black", sans-serif;
+}
+
+button:hover {
+  background-color: var(--uscyellow);
+  color: var(--black);
+}
+
+footer {
+  background-color: var(--black);
+  color: var(--white);
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: var(--uscgold);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 8px;
+  }
+
+  section {
+    margin: 10px;
+    padding: 15px;
+  }
+}
